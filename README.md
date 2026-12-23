@@ -12,6 +12,8 @@ The example is [AWS CardDemo](https://github.com/aws-samples/aws-mainframe-moder
 
 Tools can now extract hundreds of rules from old code. The hard part comes next: knowing which rules to check, and what each one touches.
 
+In a rewrite, the code structure can change. The business rules should stay the same, unless a person decides to change them. That's why this map starts from the rules.
+
 ## Design choices
 
 - **The full map stays on screen.** Picking a rule highlights its path, so you can still see where it sits in the system.
