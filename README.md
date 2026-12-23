@@ -32,6 +32,7 @@ Tools can now extract hundreds of rules from old code. The hard part comes next:
 - 44 rules were checked against the code with Claude, and 16 of them need a decision. The other 234 were extracted but not checked.
 - The findings come from reading the code. The COBOL was not run. One example was simulated in Python on the sample data.
 
-## Possible next step
+## Possible next steps
 
-Add an agent to help people search and analyze the rules.
+- Rebuild it with React and React Flow, so people can zoom, pan, and group programs in larger systems.
+- Add an agent to help people search and analyze the rules.
