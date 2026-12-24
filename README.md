@@ -2,9 +2,9 @@
 
 See how business rules run through a codebase.
 
-**[Open the map](https://yyq1025.github.io/carddemo-rule-map/)** · [Watch the 29-second demo](https://yyq1025.github.io/carddemo-rule-map/demo.mp4)
+**[Open the map](https://yyq1025.github.io/carddemo-rule-map/)**
 
-[![A rule selected on the map, with its steps on the right](screenshot.png)](https://yyq1025.github.io/carddemo-rule-map/)
+https://github.com/user-attachments/assets/67d4caac-9703-4b2f-ac3d-1aeb44971f62
 
 The example is [AWS CardDemo](https://github.com/aws-samples/aws-mainframe-modernization-carddemo), an open-source credit card system written in COBOL. The map shows 45 programs and 27 data files.
 
